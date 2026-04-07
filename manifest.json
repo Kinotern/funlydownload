@@ -1,0 +1,90 @@
+{
+   "action": {
+      "default_icon": {
+         "128": "icon128.plasmo.3c1ed2d2.png",
+         "16": "icon16.plasmo.6c567d50.png",
+         "32": "icon32.plasmo.76b92899.png",
+         "48": "icon48.plasmo.aced7582.png",
+         "64": "icon64.plasmo.8bb5e6e0.png"
+      },
+      "default_popup": "popup.html"
+   },
+   "author": "programador51",
+   "background": {
+      "service_worker": "static/background/index.js"
+   },
+   "content_scripts": [ {
+      "all_frames": true,
+      "css": [  ],
+      "js": [ "ad2.bdd16322.js" ],
+      "matches": [ "https://fansly.com/home" ],
+      "run_at": "document_end"
+   }, {
+      "all_frames": true,
+      "css": [  ],
+      "js": [ "bulkDownload.ff701fed.js" ],
+      "matches": [ "https://fansly.com/*" ],
+      "run_at": "document_end"
+   }, {
+      "all_frames": true,
+      "css": [  ],
+      "js": [ "content.6c70dcc7.js" ],
+      "matches": [ "https://fansly.com/*" ]
+   }, {
+      "css": [  ],
+      "js": [ "main.c782fbf7.js" ],
+      "matches": [ "\u003Call_urls>" ]
+   }, {
+      "css": [  ],
+      "js": [ "vault.54d3304a.js" ],
+      "matches": [ "https://fansly.com/creator/vault" ]
+   }, {
+      "all_frames": true,
+      "css": [  ],
+      "js": [ "queue.9fe24196.js" ],
+      "matches": [ "https://fansly.com/*" ]
+   }, {
+      "all_frames": true,
+      "css": [  ],
+      "js": [ "ad.1f392a85.js" ],
+      "matches": [ "https://fansly.com/*" ]
+   }, {
+      "all_frames": true,
+      "css": [  ],
+      "js": [ "queueOctober2025.d46dc18f.js" ],
+      "matches": [ "https://fansly.com/*" ]
+   } ],
+   "description": "Download the media content from fansly page",
+   "host_permissions": [ "https://cdn3.fansly.com/*", "https://fansly.com/*", "https://apiv3.fansly.com/*" ],
+   "icons": {
+      "128": "icon128.plasmo.3c1ed2d2.png",
+      "16": "icon16.plasmo.6c567d50.png",
+      "32": "icon32.plasmo.76b92899.png",
+      "48": "icon48.plasmo.aced7582.png",
+      "64": "icon64.plasmo.8bb5e6e0.png"
+   },
+   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAvzXaB4/CSxQhj4H5ZiwQxWfXXXYmAqdrKr9megXf/6v4EapykDWh0ihw3Lb+VS1MBHbgCee0VOLrAyF/yTLEpuyWl7Urej4Hl+NUELeofUFKT8kHwgciFWPUFicqgI8u+wbQdZnNJ6yZ0a+Gb7tyCMaxRGIKHcv9/G619dL871rcIbDvD+2zdMO2m2+yGydbWeteDmHQp8rNUXrTXKlGoqtqaPdABQ6AMMasDHjfoUwmSUV6lSV0U8EVEc4U5PdeNmspP9kPZZlSgqxUIiJGw8bBNyD+ilABGn3HzKi1RjMMzGOOlJ4p94IxiW7gmhgCKbuAUVQTr1UVbP/8BQWj4wIDAQAB",
+   "manifest_version": 3,
+   "name": "Fansly downloader",
+   "options_ui": {
+      "open_in_tab": true,
+      "page": "options.html"
+   },
+   "permissions": [ "storage", "scripting", "webRequest", "tabs", "cookies", "https://fansly.com/*", "https://apiv3.fansly.com/*", "downloads", "contextMenus", "nativeMessaging", "notifications" ],
+   "short_name": "FDownloadr",
+   "update_url": "https://clients2.google.com/service/update2/crx",
+   "version": "1.9.1",
+   "web_accessible_resources": [ {
+      "matches": [ "https://fansly.com/*" ],
+      "resources": [ "assets/*" ]
+   }, {
+      "matches": [ "https://fansly.com/*" ],
+      "resources": [ "ad2.dbcf6e06.jpg", "ad2.c31dab4e.png", "ad2.b24945b9.png", "ad2.f452fb6e.png", "ad2.6bcc6c8c.png", "ad2.6fb872d5.png", "ad2.ab126f69.png", "ad2.581b11f4.png" ]
+   }, {
+      "matches": [ "https://fansly.com/*" ],
+      "resources": [ "content.13adec08.css" ]
+   }, {
+      "matches": [ "https://fansly.com/*" ],
+      "resources": [ "ad.693f305f.png", "ad.70b6a12a.css" ]
+   } ]
+}
